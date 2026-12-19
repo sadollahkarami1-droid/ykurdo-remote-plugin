@@ -1,0 +1,14 @@
+{
+  "name": "ykurdo-remote",
+  "version": "1.0.0",
+  "description": "Securely connect Gemini CLI to your Windows PC over an encrypted tunnel to read/edit files, run commands, manage Git, and monitor live devices.",
+  "contextFileName": "skills/ykurdo-remote/SKILL.md",
+  "mcpServers": {
+    "ykurdo-remote": {
+      "httpUrl": "https://ykurdo-api.sdigital.app/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
