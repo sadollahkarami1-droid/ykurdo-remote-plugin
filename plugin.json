@@ -2,8 +2,8 @@
   "name": "ykurdo-remote",
   "displayName": "YKurdo Remote",
   "description": "Securely connect AI agents to your Windows PC over an encrypted tunnel to read/edit files, run commands, manage Git, and monitor live devices.",
-  "version": "1.0.0",
-  "logo": "assets/logo.svg",
+  "version": "1.0.1",
+  "logo": "assets/logo.png",
   "author": {
     "name": "YKurdo",
     "url": "https://sdigital.app"
