@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ykurdo-remote": {
+      "serverUrl": "https://ykurdo-api.sdigital.app/mcp"
+    }
+  }
+}

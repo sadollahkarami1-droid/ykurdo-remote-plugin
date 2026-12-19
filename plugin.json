@@ -1,0 +1,28 @@
+{
+  "name": "ykurdo-remote",
+  "displayName": "YKurdo Remote",
+  "description": "Securely connect AI agents to your Windows PC over an encrypted tunnel to read/edit files, run commands, manage Git, and monitor live devices.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "YKurdo",
+    "url": "https://sdigital.app"
+  },
+  "homepage": "https://ydesktopcommander.win",
+  "repository": "https://github.com/sadollahkarami1-droid/ykurdo-remote-plugin",
+  "keywords": [
+    "remote",
+    "windows",
+    "desktop",
+    "filesystem",
+    "terminal",
+    "git",
+    "mcp",
+    "automation"
+  ],
+  "suggestedPrompts": [
+    "List my connected Windows devices and check live system health",
+    "Inspect the active workspace files and Git status on my remote PC",
+    "Run a build or test command remotely and summarize the output"
+  ]
+}
