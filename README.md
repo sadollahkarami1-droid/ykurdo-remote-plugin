@@ -11,10 +11,27 @@
 
 ## Getting Started
 
-1. **Install the plugin** in Antigravity (via the Marketplace or `agy plugin install https://github.com/sadollahkarami1-droid/ykurdo-remote-plugin`).
-2. **Sign in with OAuth** when prompted by Antigravity — connects securely to `https://ykurdo-api.sdigital.app/mcp`.
-3. **Install the Windows Companion App** from [ydesktopcommander.win](https://ydesktopcommander.win) and sign in with the same account.
-4. **Toggle Remote On** in the Windows app and start working from Antigravity!
+Install **YKurdo Remote** in your preferred AI agent platform:
+
+- **Google Antigravity:**
+  ```bash
+  agy plugin install https://github.com/sadollahkarami1-droid/ykurdo-remote-plugin
+  ```
+- **Gemini CLI:**
+  ```bash
+  gemini extensions install https://github.com/sadollahkarami1-droid/ykurdo-remote-plugin
+  ```
+- **Claude Code:**
+  ```text
+  /plugin marketplace add sadollahkarami1-droid/ykurdo-remote-plugin
+  /plugin install ykurdo-remote@ykurdo-remote-marketplace
+  ```
+- **Claude.ai / Claude Desktop (Custom Connector):** Add `https://ykurdo-api.sdigital.app/mcp` under **Settings → Connectors → Add custom connector**.
+
+Then:
+1. **Sign in with OAuth** when prompted — connects securely to `https://ykurdo-api.sdigital.app/mcp`.
+2. **Install the Windows Companion App** from [ydesktopcommander.win](https://ydesktopcommander.win) and sign in with the same account.
+3. **Toggle Remote On** in the Windows app and start working!
 
 ## Pricing & Free Credits
 

@@ -1,0 +1,27 @@
+{
+  "name": "ykurdo-remote",
+  "version": "1.0.1",
+  "description": "Securely connect Claude Code to your Windows PC over an encrypted tunnel to inspect workspaces, read/edit files, run Git operations, execute commands, and monitor live devices.",
+  "author": {
+    "name": "YKurdo",
+    "url": "https://sdigital.app"
+  },
+  "homepage": "https://ydesktopcommander.win",
+  "repository": "https://github.com/sadollahkarami1-droid/ykurdo-remote-plugin",
+  "license": "MIT",
+  "keywords": [
+    "remote",
+    "windows",
+    "desktop",
+    "mcp",
+    "filesystem",
+    "git",
+    "automation"
+  ],
+  "mcpServers": {
+    "ykurdo-remote": {
+      "type": "http",
+      "url": "https://ykurdo-api.sdigital.app/mcp"
+    }
+  }
+}

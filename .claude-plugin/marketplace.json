@@ -1,0 +1,14 @@
+{
+  "name": "ykurdo-remote-marketplace",
+  "owner": {
+    "name": "YKurdo",
+    "url": "https://ydesktopcommander.win"
+  },
+  "plugins": [
+    {
+      "name": "ykurdo-remote",
+      "source": "./",
+      "description": "Securely connect Claude Code to your Windows PC over an encrypted tunnel to read/edit files, run commands, manage Git, and monitor live devices."
+    }
+  ]
+}
