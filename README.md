@@ -16,9 +16,9 @@
 3. **Install the Windows Companion App** from [ydesktopcommander.win](https://ydesktopcommander.win) and sign in with the same account.
 4. **Toggle Remote On** in the Windows app and start working from Antigravity!
 
-## Pricing & Free Trial
+## Pricing & Free Credits
 
-- **Free Trial:** Includes a 30-day free trial with 5,000 credits per device.
+- **Free Tier:** Includes 5,000 free credits per device to get started.
 - **Pro Plans:** Monthly, Yearly, and Lifetime subscriptions are managed securely via Stripe through your account at [ydesktopcommander.win](https://ydesktopcommander.win) and [sdigital.app](https://sdigital.app).
 
 ## Included Components
