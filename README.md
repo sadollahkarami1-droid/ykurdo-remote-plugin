@@ -1,3 +1,5 @@
+[![YKurdo Remote — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-sadollahkarami1-droid-ykurdo-remote?utm_source=badge)
+
 # YKurdo Remote
 
 **YKurdo Remote** securely connects Google Antigravity to your Windows PC over an encrypted cloud tunnel — giving your AI agent real-time access to approved workspaces, files, Git repositories, terminal commands, and live system diagnostics from anywhere.
